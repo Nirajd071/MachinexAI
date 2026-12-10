@@ -295,7 +295,6 @@ MachinexAI/
 ├── package.json                                  # Root pnpm workspace scripts (build, typecheck)
 ├── pnpm-workspace.yaml                           # pnpm catalog, platform overrides & package globs
 ├── README.md                                     # Project documentation
-├── replit.md                                     # Workspace operations notes
 ├── backend/
 │   ├── .env.example                              # SMTP, recipient & CORS environment template
 │   ├── README.md                                 # Backend architecture & API reference
